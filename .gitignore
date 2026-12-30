@@ -1,3 +1,6 @@
 __pycache__/
 frontend/node_modules/
 frontend/dist/
+
+# The database is not kept in git.
+/oni.db
