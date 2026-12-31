@@ -4,3 +4,6 @@ frontend/dist/
 
 # The database is not kept in git.
 /oni.db
+
+# Git is for code. The big files are shared through Google storage by Colony.
+/screenshots/

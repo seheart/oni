@@ -54,3 +54,8 @@ V-SNDST-C-337013521-0-V9-J3ET5
 ## Links
 
 - [Oxygen Not Included on Steam](https://store.steampowered.com/app/457140/Oxygen_Not_Included/)
+
+## Big files
+
+The big files (pictures, models) aren't in git: git is for code. Colony keeps them in Google
+storage and brings them here once this repo is in `~/Projects`.
